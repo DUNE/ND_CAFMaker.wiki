@@ -3,3 +3,4 @@ Welcome to the ND_CAFMaker wiki!
 ## Getting started
 
 - [How CAFs Are Organized](How-CAFs-Are-Organized): one CAF entry per spill, detector-specific reconstructed interactions, and ND-LAr/TMS track matching.
+- [CAF Quick Start](CAF-Quick-Start): open a CAF, inspect branches, count entries, and make first plots.
