@@ -9,6 +9,14 @@ This page maps the files that commonly appear before and after ND_CAFMaker. It i
 
 For the structure inside the final CAF, see [How CAFs Are Organized](How-CAFs-Are-Organized). For first ROOT commands, see [CAF Quick Start](CAF-Quick-Start).
 
+## Why the CAF combines these
+
+A central reason the CAF exists is to bring these disparate inputs together into something easier to analyze.
+The ND currently runs several independent reconstruction chains: SPINE/DLP and Pandora both reconstruct ND-LAr; then ND-LAr/2x2 is matched to TMS/MINERvA, reconstructed independently; and SAND has its own reconstruction as well.
+Each has its own format and conventions.
+The CAF gathers these, together with generator and detector-simulation truth, into one consistent record per readout and cross-links them — for example, matching ND-LAr and TMS tracks — so you can start from a single documented object instead of stitching the upstream formats together by hand.
+The degree of parallelism is expected to lessen as production moves to the Phlex framework, but the consolidation role remains.
+
 ## One-line summary
 
 ```text
