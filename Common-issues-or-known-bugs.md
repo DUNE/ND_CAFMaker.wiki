@@ -4,6 +4,8 @@ Descriptions of, reasons for, and solutions to commonly found issues or known bu
 
 ## truthOverlap values returning 0 through SRProxy
 
+Identified by Alistair Carney on Wednesday 21st October. Investigation supported by Alexander Booth, Eva Sabater, and Luke Pickering.
+
 ### Description
 When attempting to access the values of the truthOverlap vector at the particle/track/shower level it returns all values as 0. However, at the interaction level can access all values of truthOverlap, non-zero or otherwise.
 
